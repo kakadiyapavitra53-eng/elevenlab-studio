@@ -1,0 +1,6 @@
+{
+  "name": "ElevenLab Studio",
+  "description": "Interactive 3D portfolio and digital agency website for ElevenLab Studio. Modern websites, SEO, social media design, video editing, and AI solutions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
